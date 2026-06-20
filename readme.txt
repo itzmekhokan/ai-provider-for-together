@@ -38,6 +38,17 @@ Create an API key on your [Together AI API keys](https://api.together.xyz/settin
 
 The plugin lists the chat-capable models served by Together AI. Because Together AI hosts a large, evolving catalog of open models, the available list reflects whatever chat models the platform currently serves. Non-chat models (embeddings, moderation, rerank, image, and audio models) are not listed, as this provider handles text generation.
 
+== External services ==
+
+This plugin connects to the Together AI API to provide text generation with the open models Together AI serves. It is required for the plugin's core purpose: it registers Together AI as a provider for the WordPress AI Client so that AI features can generate responses.
+
+The plugin sends a request to Together AI's API (https://api.together.xyz/v1) each time a consuming AI feature generates content through the Together AI provider. Each request includes your Together AI API key (for authentication) and the input you submit for generation — such as the prompt text, any chat messages, and any image input you provide for vision-capable models. No request is sent unless an AI feature actively triggers a generation, and no data is sent until you have configured a Together AI API key. The plugin does not send any data on its own.
+
+This service is provided by Together AI. Please review their terms and privacy policy:
+
+* Terms of Service: https://www.together.ai/terms-of-service
+* Privacy Policy: https://www.together.ai/privacy
+
 == Changelog ==
 
 = 1.0.0 =
