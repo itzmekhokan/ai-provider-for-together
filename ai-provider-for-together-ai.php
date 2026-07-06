@@ -11,7 +11,7 @@
  * Author URI: https://profiles.wordpress.org/khokansardar/
  * License: GPL-2.0-or-later
  * License URI: https://spdx.org/licenses/GPL-2.0-or-later.html
- * Text Domain: ai-provider-for-together
+ * Text Domain: ai-provider-for-together-ai
  *
  * @package WordPress\TogetherAiProvider
  */

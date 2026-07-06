@@ -77,7 +77,7 @@ class TogetherProvider extends AbstractApiProvider
             if (function_exists('__')) {
                 $providerMetadataArgs[] = __(
                     'Text generation with open models on Together AI.',
-                    'ai-provider-for-together'
+                    'ai-provider-for-together-ai'
                 );
             } else {
                 $providerMetadataArgs[] = 'Text generation with open models on Together AI.';
